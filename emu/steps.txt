@@ -1,0 +1,4 @@
+start
+wait 20
+shot a1
+dump a1
