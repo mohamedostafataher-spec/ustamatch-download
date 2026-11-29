@@ -16,8 +16,6 @@ tap طلباتي
 wait 4
 shot q1
 dump q1
-back
-wait 1
 tap حسابي
 wait 3
 sh input swipe 540 1900 540 300 300
