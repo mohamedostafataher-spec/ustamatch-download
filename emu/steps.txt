@@ -1,3 +1,4 @@
+#apk https://tmpfiles.org/wSAhYNAmUEiF/x64.apk
 start
 wait 25
 field 0 01099990001
