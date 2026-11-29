@@ -3,7 +3,8 @@ set -x
 adb wait-for-device
 until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ]; do sleep 3; done
 mkdir -p /tmp/shots
-D=$(curl -sL https://tmpfiles.org/w9Az3lE31e1g/x64.zip | grep -oE 'https://tmpfiles.org/dl/[^"]*x64.zip' | head -1)
+U=$(grep -m1 '^#apk ' emu/steps.txt | cut -d' ' -f2)
+D=$(curl -sL "$U" | grep -oE 'https://tmpfiles.org/dl/[^"]*x64.zip|https://tmpfiles.org/dl/[^"]*x64.apk' | head -1)
 curl -sL -o /tmp/u.apk "$D"
 sha256sum /tmp/u.apk
 adb install -r /tmp/u.apk > /tmp/shots/pkg.txt 2>&1; adb shell pm list packages | grep basma >> /tmp/shots/pkg.txt; adb shell wm size >> /tmp/shots/pkg.txt
