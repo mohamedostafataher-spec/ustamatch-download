@@ -1,13 +1,22 @@
 start
 wait 25
-shot a1
 tap حساب جديد
-wait 3
-shot b1
-dump b1
-tap Customer
-tap عميل
-tap عايز
 wait 2
-shot b2
-dump b2
+tap عميل
+field 0 TD Customer
+field 1 01099990001
+field 2 Td123456
+back
+wait 1
+shot c1
+dump c1
+tap إنشاء حساب
+tap تسجيل
+tap سجل
+tap أنشئ
+wait 8
+shot c2
+dump c2
+wait 5
+shot c3
+dump c3
