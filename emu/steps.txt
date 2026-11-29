@@ -4,41 +4,37 @@ sh input keyevent 3
 wait 5
 start
 wait 40
-tap حساب جديد
-wait 2
-tap عميل
-field 0 TD Customer
-field 1 01099990001
-field 2 Td123456
+field 0 01099990001
+field 1 Td123456
 back
 wait 1
-sh input tap 540 2170
+tap دخول
 wait 12
 tap Deny
-wait 3
-shot m0
-tap كهرباء
-wait 3
-field 0 [TD] socket repair
-field 1 Test request one socket not working
-field 2 Nasr City
+wait 2
+tap طلباتي
+wait 4
+shot q1
+dump q1
 back
 wait 1
-shot m1
-tap ابعت الطلب
-tap Deny
-wait 10
-shot m2
-dump m2
 tap حسابي
 wait 3
-sh input swipe 540 1700 540 600 300
+sh input swipe 540 1900 540 300 300
 wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+shot q2
+dump q2
 tap تسجيل الخروج
 tap خروج
 wait 4
-shot m3
-dump m3
+shot q3
+dump q3
 tap حساب جديد
 wait 2
 tap فني
@@ -72,8 +68,16 @@ back
 wait 2
 tap حسابي
 wait 3
-sh input swipe 540 1700 540 600 300
+sh input swipe 540 1900 540 300 300
 wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+sh input swipe 540 1900 540 300 300
+wait 1
+shot n4
+dump n4
 tap تسجيل الخروج
 tap خروج
 wait 4
