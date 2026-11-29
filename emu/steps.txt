@@ -4,36 +4,24 @@ sh input keyevent 3
 wait 5
 start
 wait 40
-field 0 01099990002
+field 0 01099990001
 field 1 Td123456
 back
 wait 1
 tap دخول
 wait 12
-tapn طلبات جديدة|1
+tap طلباتي
 wait 4
 tap TD
 wait 4
-field 0 500
-back
+shot k1
+dump k1
+tap قبول
+tap اقبل
+wait 5
+shot k2
+dump k2
+sh input swipe 540 1700 540 700 300
 wait 1
-shot j1
-tap ابعت عرض السعر
-wait 6
-shot j2
-dump j2
-back
-wait 2
-tap حسابي
-wait 3
-shot j3
-dump j3
-sh input swipe 540 1700 540 600 300
-wait 1
-shot j4
-dump j4
-tap تسجيل الخروج
-tap خروج
-wait 4
-shot j5
-dump j5
+shot k3
+dump k3
