@@ -6,26 +6,22 @@ back
 wait 1
 tap دخول
 wait 12
-shot e1
-tapn الخدمات|1
-wait 3
-shot e2
-dump e2
-tap طلباتي
-wait 3
-shot e3
-dump e3
-tap قريب منك
-wait 5
-shot e4
-dump e4
-tap حسابي
-wait 3
-shot e5
-dump e5
-tapn الخدمات|1
-wait 2
 tap كهرباء
 wait 3
-shot e6
-dump e6
+shot f1
+dump f1
+back
+wait 2
+tap قريب منك
+wait 5
+tap Deny
+wait 5
+shot f2
+dump f2
+tap حسابي
+wait 3
+shot f3
+dump f3
+tap طلباتي
+wait 3
+shot f4
