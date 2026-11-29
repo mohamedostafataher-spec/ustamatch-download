@@ -1,34 +1,24 @@
-#apk https://tmpfiles.org/wSAhYNAmUEiF/x64.apk
+#apk https://tmpfiles.org/w2AwY2fochR6/x64.apk
 wait 30
 sh input keyevent 3
 wait 5
 start
 wait 40
-field 0 01099990001
-field 1 Td123456
+tap حساب جديد
+wait 2
+tap فني
+field 0 TD Tech
+field 1 01099990002
+field 2 Td123456
 back
 wait 1
-tap دخول
-wait 12
-tap كهرباء
-wait 3
-field 0 [TD] socket repair
-field 1 Test request one socket not working
-field 2 Nasr City
-back
-wait 1
-shot g1
-tap ابعت الطلب
+shot h0
+dump h0
+sh input tap 540 2170
+wait 10
 tap Deny
-wait 3
-wait 8
-shot g2
-dump g2
-tap طلباتي
-wait 4
-shot g3
-dump g3
-tapn TD|0
-wait 4
-shot g4
-dump g4
+shot h1
+dump h1
+wait 5
+shot h2
+dump h2
