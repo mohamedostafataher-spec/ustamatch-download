@@ -4,23 +4,20 @@ sh input keyevent 3
 wait 5
 start
 wait 40
-tap حساب جديد
-wait 2
-tap فني
-field 0 TD Tech
-field 1 01099990002
-field 2 Td123456
+field 0 01099990002
+field 1 Td123456
 back
 wait 1
-sh input swipe 540 1700 540 600 300
-wait 1
-shot h0
-dump h0
-tap سجّل
+tap دخول
 wait 12
 tap Deny
-shot h1
-dump h1
+shot i1
+tapn طلبات جديدة|1
 wait 5
-shot h2
-dump h2
+tap Deny
+shot i2
+dump i2
+tap TD
+wait 4
+shot i3
+dump i3
