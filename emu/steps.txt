@@ -12,10 +12,12 @@ field 1 01099990002
 field 2 Td123456
 back
 wait 1
+sh input swipe 540 1700 540 600 300
+wait 1
 shot h0
 dump h0
-sh input tap 540 2170
-wait 10
+tap سجّل
+wait 12
 tap Deny
 shot h1
 dump h1
