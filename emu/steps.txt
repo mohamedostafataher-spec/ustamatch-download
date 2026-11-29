@@ -1,21 +1,31 @@
 start
 wait 25
-tap حساب جديد
-wait 2
-tap عميل
-field 0 TD Customer
-field 1 01099990001
-field 2 Td123456
+field 0 01099990001
+field 1 Td123456
 back
 wait 1
-sh input tap 540 2170
-wait 10
-shot d1
-dump d1
-wait 6
-shot d2
-dump d2
-sh input swipe 540 1800 540 900 300
-wait 1
-shot d3
-dump d3
+tap دخول
+wait 12
+shot e1
+tapn الخدمات|1
+wait 3
+shot e2
+dump e2
+tap طلباتي
+wait 3
+shot e3
+dump e3
+tap قريب منك
+wait 5
+shot e4
+dump e4
+tap حسابي
+wait 3
+shot e5
+dump e5
+tapn الخدمات|1
+wait 2
+tap كهرباء
+wait 3
+shot e6
+dump e6
