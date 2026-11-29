@@ -1,4 +1,13 @@
 start
 wait 25
 shot a1
-dump a1
+tap حساب جديد
+wait 3
+shot b1
+dump b1
+tap Customer
+tap عميل
+tap عايز
+wait 2
+shot b2
+dump b2
