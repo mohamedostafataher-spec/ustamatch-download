@@ -1,6 +1,9 @@
 #apk https://tmpfiles.org/wSAhYNAmUEiF/x64.apk
+wait 30
+sh input keyevent 3
+wait 5
 start
-wait 25
+wait 40
 field 0 01099990001
 field 1 Td123456
 back
