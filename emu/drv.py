@@ -58,5 +58,5 @@ if __name__=='__main__':
         elif cmd=='expect':
             ok=any(arg in n['t'] for n in dump()); L(('PASS ' if ok else 'FAIL ')+'expect '+arg)
         elif cmd=='sh': L('SH '+sh('shell',*arg.split(' ')).strip()[:300])
-        elif cmd=='start': sh('shell','am','start','-n','eg.basma.basma/.MainActivity'); L('START')
+        elif cmd=='start': sh('shell','monkey','-p','eg.basma.basma','-c','android.intent.category.LAUNCHER','1'); L('START')
         elif cmd=='clear': sh('shell','pm','clear','eg.basma.basma'); L('CLEARED')
