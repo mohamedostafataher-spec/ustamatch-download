@@ -12,20 +12,21 @@ tap دخول
 wait 12
 tap كهرباء
 wait 3
-shot f1
-dump f1
+field 0 [TD] socket repair
+field 1 Test request one socket not working
+field 2 Nasr City
 back
-wait 2
-tap قريب منك
-wait 5
-tap Deny
-wait 5
-shot f2
-dump f2
-tap حسابي
-wait 3
-shot f3
-dump f3
+wait 1
+shot g1
+tap ابعت الطلب
+wait 8
+shot g2
+dump g2
 tap طلباتي
-wait 3
-shot f4
+wait 4
+shot g3
+dump g3
+tapn TD|0
+wait 4
+shot g4
+dump g4
