@@ -1,38 +1,9 @@
-#apk https://tmpfiles.org/wFA8YBKmQBdI/x64b28.zip
+#apk https://tmpfiles.org/w8AEYVMVogT0/x64c.zip
 wait 30
 sh input keyevent 3
 wait 5
 start
 wait 40
-field 0 01099990001
-field 1 Td123456
-back
-wait 1
-tap دخول
-wait 12
-tap Deny
-wait 2
-tap طلباتي
-wait 4
-shot q1
-dump q1
-tap حسابي
-wait 3
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-shot q2
-dump q2
-tap تسجيل الخروج
-tap خروج
-wait 4
-shot q3
-dump q3
 tap حساب جديد
 wait 2
 tap فني
@@ -52,6 +23,8 @@ wait 3
 tapn طلبات جديدة|1
 wait 5
 tap Deny
+shot n1b
+dump n1b
 tap TD
 wait 4
 field 0 500
@@ -62,23 +35,10 @@ tap ابعت عرض السعر
 wait 6
 shot n3
 dump n3
-back
+clear
 wait 2
-tap حسابي
-wait 3
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-sh input swipe 540 1900 540 300 300
-wait 1
-shot n4
-dump n4
-tap تسجيل الخروج
-tap خروج
-wait 4
+start
+wait 30
 field 0 01099990001
 field 1 Td123456
 back
@@ -88,6 +48,7 @@ wait 12
 tap Deny
 tap طلباتي
 wait 4
+shot q1
 tap TD
 wait 5
 shot p1
