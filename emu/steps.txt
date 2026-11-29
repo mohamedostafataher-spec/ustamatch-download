@@ -1,4 +1,4 @@
 start
-wait 20
+wait 25
 shot a1
 dump a1
