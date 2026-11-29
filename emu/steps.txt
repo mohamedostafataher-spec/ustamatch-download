@@ -19,6 +19,8 @@ back
 wait 1
 shot g1
 tap ابعت الطلب
+tap Deny
+wait 3
 wait 8
 shot g2
 dump g2
