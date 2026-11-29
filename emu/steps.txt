@@ -1,27 +1,95 @@
-#apk https://tmpfiles.org/w2AwY2fochR6/x64.apk
+#apk https://tmpfiles.org/wFA8YBKmQBdI/x64b28.zip
 wait 30
 sh input keyevent 3
 wait 5
 start
 wait 40
+tap حساب جديد
+wait 2
+tap عميل
+field 0 TD Customer
+field 1 01099990001
+field 2 Td123456
+back
+wait 1
+sh input tap 540 2170
+wait 12
+tap Deny
+wait 3
+shot m0
+tap كهرباء
+wait 3
+field 0 [TD] socket repair
+field 1 Test request one socket not working
+field 2 Nasr City
+back
+wait 1
+shot m1
+tap ابعت الطلب
+tap Deny
+wait 10
+shot m2
+dump m2
+tap حسابي
+wait 3
+sh input swipe 540 1700 540 600 300
+wait 1
+tap تسجيل الخروج
+tap خروج
+wait 4
+shot m3
+dump m3
+tap حساب جديد
+wait 2
+tap فني
+field 0 TD Tech
+field 1 01099990002
+field 2 Td123456
+back
+wait 1
+sh input swipe 540 1700 540 600 300
+wait 1
+tap سجّل
+wait 12
+tap Deny
+shot n1
+dump n1
+wait 3
+tapn طلبات جديدة|1
+wait 5
+tap Deny
+tap TD
+wait 4
+field 0 500
+back
+wait 1
+shot n2
+tap ابعت عرض السعر
+wait 6
+shot n3
+dump n3
+back
+wait 2
+tap حسابي
+wait 3
+sh input swipe 540 1700 540 600 300
+wait 1
+tap تسجيل الخروج
+tap خروج
+wait 4
 field 0 01099990001
 field 1 Td123456
 back
 wait 1
 tap دخول
 wait 12
+tap Deny
 tap طلباتي
 wait 4
 tap TD
-wait 4
-shot k1
-dump k1
-tap قبول
-tap اقبل
 wait 5
-shot k2
-dump k2
+shot p1
+dump p1
 sh input swipe 540 1700 540 700 300
 wait 1
-shot k3
-dump k3
+shot p2
