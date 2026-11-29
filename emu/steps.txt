@@ -10,14 +10,30 @@ back
 wait 1
 tap دخول
 wait 12
-tap Deny
-shot i1
 tapn طلبات جديدة|1
-wait 5
-tap Deny
-shot i2
-dump i2
+wait 4
 tap TD
 wait 4
-shot i3
-dump i3
+field 0 500
+back
+wait 1
+shot j1
+tap ابعت عرض السعر
+wait 6
+shot j2
+dump j2
+back
+wait 2
+tap حسابي
+wait 3
+shot j3
+dump j3
+sh input swipe 540 1700 540 600 300
+wait 1
+shot j4
+dump j4
+tap تسجيل الخروج
+tap خروج
+wait 4
+shot j5
+dump j5
