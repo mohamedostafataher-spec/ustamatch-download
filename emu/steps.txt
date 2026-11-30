@@ -55,3 +55,4 @@ shot o1
 dump o1
 sh shell svc wifi enable
 sh shell svc data enable
+# rerun deposit test
