@@ -12,7 +12,9 @@ field 1 Td123456
 back
 wait 1
 tap دخول
-wait 18
+wait 30
+tap دخول
+wait 20
 tap Deny
 wait 8
 shot p2-home
