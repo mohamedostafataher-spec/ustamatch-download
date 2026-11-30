@@ -24,6 +24,8 @@ wait 8
 shot p4-request
 dump p4-request
 tapn قريب|0
+wait 5
+tap While using the app
 wait 8
 shot p3-nearby
 dump p3-nearby
