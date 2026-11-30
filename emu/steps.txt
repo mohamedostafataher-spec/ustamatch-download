@@ -1,58 +1,29 @@
-#apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/latest/Ustamatch.apk
+#apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/x64test/ux64-part-aa
+#apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/x64test/ux64-part-ab
 wait 30
-sh shell mkdir -p /sdcard/DCIM/Camera
-sh shell screencap -p /sdcard/DCIM/Camera/td.png
-sh shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/DCIM/Camera/td.png
-clear
 start
 wait 35
-shot s0
-dump s0
+shot p1-auth
+dump p1-auth
 field 0 01099990001
 field 1 Td123456
 back
 wait 1
 tap دخول
-wait 16
-tap Deny
-wait 6
-shot s1
-dump s1
-tapn طلباتي|1
-wait 6
-tapn طلباتي|0
-wait 6
-shot s2
-dump s2
-tap TD
-wait 10
-shot s3
-dump s3
-tap اقبل
-wait 14
-shot s4
-dump s4
-tap ارفع صورة إيصال التحويل
-wait 10
-shot s5
-dump s5
-sh shell input tap 180 780
-wait 10
-shot s6
-dump s6
-back
-wait 2
-back
-wait 2
-sh shell svc wifi disable
-sh shell svc data disable
-wait 3
-start
 wait 18
-tapn طلباتي|1
-wait 14
-shot o1
-dump o1
-sh shell svc wifi enable
-sh shell svc data enable
-# rerun deposit test
+tap Deny
+wait 8
+shot p2-home
+dump p2-home
+tap أقرب
+wait 8
+shot p3-nearby
+dump p3-nearby
+tapn طلب|0
+wait 8
+shot p4-request
+dump p4-request
+back
+wait 3
+shot p5-back
+dump p5-back
