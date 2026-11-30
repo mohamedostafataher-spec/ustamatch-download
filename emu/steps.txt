@@ -19,15 +19,17 @@ tap Deny
 wait 8
 shot p2-home
 dump p2-home
-tap أقرب
-wait 8
-shot p3-nearby
-dump p3-nearby
-tapn طلب|0
+tapn طلباتي|0
 wait 8
 shot p4-request
 dump p4-request
-back
-wait 3
-shot p5-back
-dump p5-back
+tapn قريب|0
+wait 8
+shot p3-nearby
+dump p3-nearby
+tapn الخدمات|0
+wait 6
+tap سباكة
+wait 8
+shot p6-service
+dump p6-service
