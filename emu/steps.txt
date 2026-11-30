@@ -1,57 +1,57 @@
-#apk https://tmpfiles.org/w8AEYVMVogT0/x64c.zip
+#apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/latest/Ustamatch.apk
 wait 30
-sh input keyevent 3
-wait 5
-start
-wait 40
-field 0 01099990002
-field 1 Td123456
-back
-wait 1
-tap دخول
-wait 12
-tap Deny
-shot n1
-dump n1
-wait 3
-tapn طلبات جديدة|1
-wait 8
-tap Deny
-wait 5
-tap لوحتي
-wait 5
-tapn طلبات جديدة|1
-wait 15
-shot n1b
-dump n1b
-tap TD
-wait 4
-field 0 500
-back
-wait 1
-shot n2
-tap ابعت عرض السعر
-wait 6
-shot n3
-dump n3
+sh shell mkdir -p /sdcard/DCIM/Camera
+sh shell screencap -p /sdcard/DCIM/Camera/td.png
+sh shell am broadcast -a android.intent.action.MEDIA_SCANNER_SCAN_FILE -d file:///sdcard/DCIM/Camera/td.png
 clear
-wait 2
 start
-wait 30
+wait 35
+shot s0
+dump s0
 field 0 01099990001
 field 1 Td123456
 back
 wait 1
 tap دخول
-wait 12
+wait 16
 tap Deny
-tap طلباتي
-wait 4
-shot q1
+wait 6
+shot s1
+dump s1
+tapn طلباتي|1
+wait 6
+tapn طلباتي|0
+wait 6
+shot s2
+dump s2
 tap TD
-wait 5
-shot p1
-dump p1
-sh input swipe 540 1700 540 700 300
-wait 1
-shot p2
+wait 10
+shot s3
+dump s3
+tap اقبل
+wait 14
+shot s4
+dump s4
+tap ارفع صورة إيصال التحويل
+wait 10
+shot s5
+dump s5
+sh shell input tap 180 780
+wait 10
+shot s6
+dump s6
+back
+wait 2
+back
+wait 2
+sh shell svc wifi disable
+sh shell svc data disable
+wait 3
+start
+wait 18
+tapn طلباتي|1
+wait 14
+shot o1
+dump o1
+sh shell svc wifi enable
+sh shell svc data enable
