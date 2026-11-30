@@ -1,8 +1,10 @@
 #apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/x64test/ux64-part-aa
 #apk https://github.com/mohamedostafataher-spec/ustamatch-download/releases/download/x64test/ux64-part-ab
-wait 30
+wait 45
 start
-wait 35
+wait 40
+tap Wait
+wait 8
 shot p1-auth
 dump p1-auth
 field 0 01099990001
