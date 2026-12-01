@@ -33,7 +33,7 @@ wait 3
 tapn قريب|0
 wait 6
 tap While using the app
-wait 12
+wait 16
 dump promo-6-nearby
 tap أحمد محمود
 wait 8
