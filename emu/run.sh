@@ -3,6 +3,7 @@ set -x
 adb wait-for-device
 until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ]; do sleep 3; done
 adb shell wm size 1080x2400
+adb emu geo fix 31.2569 29.9602 || true
 mkdir -p /tmp/shots
 grep '^#apk ' emu/steps.txt | cut -d' ' -f2 > /tmp/urls.txt
 i=0; while read -r u; do i=$((i+1)); curl -sL -o /tmp/part$i "$u"; done < /tmp/urls.txt
