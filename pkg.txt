@@ -1,0 +1,5 @@
+Performing Streamed Install
+Success
+package:eg.basma.basma
+Physical size: 1080x2340
+Override size: 1080x2400

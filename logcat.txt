@@ -1,0 +1,60 @@
+12-01 22:38:42.651  6495  6495 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:38:42.798  6495  6495 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:38:44.043  6495  6495 D AndroidRuntime: Shutting down VM
+12-01 22:38:44.611  6514  6514 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:38:44.661  6514  6514 I AndroidRuntime: Using default boot image
+12-01 22:38:44.662  6514  6514 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:38:44.769  6514  6514 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-01 22:38:44.848  6514  6514 D AndroidRuntime: Shutting down VM
+12-01 22:38:44.893   763   763 V GrantPermissionsActivity: Logged buttons presented and clicked permissionGroupName=android.permission-group.LOCATION uid=10167 package=eg.basma.basma presentedButtons=44 clickedButton=4 s
+12-01 22:38:44.963   763   763 V GrantPermissionsActivity: Permission grant result requestId=8884997914579982524 callingUid=10167 callingPackage=eg.basma.basma permission=android.permission.ACCESS_FINE_LOCATION isImplici
+12-01 22:38:44.963   763   763 V GrantPermissionsActivity: Permission grant result requestId=8884997914579982524 callingUid=10167 callingPackage=eg.basma.basma permission=android.permission.ACCESS_COARSE_LOCATION isImpli
+12-01 22:38:56.756  5536  5582 I flutter :   [1m[flutter_map][0m
+12-01 22:38:56.756  5536  5582 I flutter :     We want to help keep OpenStreetMap available for everyone. Our examples
+12-01 22:38:56.756  5536  5582 I flutter :     and demo app use the public tile servers, but they are NOT free to use by
+12-01 22:38:56.756  5536  5582 I flutter :     everyone! Please review whether the OpenStreetMap tile servers are suitable
+12-01 22:38:56.756  5536  5582 I flutter :     for your project.
+12-01 22:38:56.756  5536  5582 I flutter :     See:
+12-01 22:38:56.756  5536  5582 I flutter :       * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+12-01 22:38:56.756  5536  5582 I flutter :       * https://docs.fleaflet.dev/osm-warn for more information about this warning
+12-01 22:39:01.445  6645  6645 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:01.446  6645  6645 I AndroidRuntime: Using default boot image
+12-01 22:39:01.446  6645  6645 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:01.488  6645  6645 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:39:02.539  6645  6645 D AndroidRuntime: Shutting down VM
+12-01 22:39:02.830   500   543 I ActivityManager: Start proc 6677:com.google.android.gms.ui/u0a122 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-01 22:39:03.054  6723  6723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:03.061  6723  6723 I AndroidRuntime: Using default boot image
+12-01 22:39:03.061  6723  6723 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:03.119  6723  6723 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-01 22:39:03.420  6723  6723 D AndroidRuntime: Shutting down VM
+12-01 22:39:06.866  6741  6741 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:06.868  6741  6741 I AndroidRuntime: Using default boot image
+12-01 22:39:06.868  6741  6741 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:06.920  6741  6741 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:39:08.020  6741  6741 D AndroidRuntime: Shutting down VM
+12-01 22:39:08.472  6761  6761 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:08.473  6761  6761 I AndroidRuntime: Using default boot image
+12-01 22:39:08.473  6761  6761 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:08.518  6761  6761 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:39:09.561  6761  6761 D AndroidRuntime: Shutting down VM
+12-01 22:39:10.015  6784  6784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:10.016  6784  6784 I AndroidRuntime: Using default boot image
+12-01 22:39:10.016  6784  6784 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:10.054  6784  6784 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-01 22:39:10.059  6784  6784 D AndroidRuntime: Shutting down VM
+12-01 22:39:18.796  6810  6810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:18.797  6810  6810 I AndroidRuntime: Using default boot image
+12-01 22:39:18.797  6810  6810 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:18.836  6810  6810 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:39:19.892  6810  6810 D AndroidRuntime: Shutting down VM
+12-01 22:39:20.349  6831  6831 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:20.350  6831  6831 I AndroidRuntime: Using default boot image
+12-01 22:39:20.350  6831  6831 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:20.392  6831  6831 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-01 22:39:20.693  6831  6831 D AndroidRuntime: Shutting down VM
+12-01 22:39:23.348  6851  6851 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-01 22:39:23.349  6851  6851 I AndroidRuntime: Using default boot image
+12-01 22:39:23.349  6851  6851 I AndroidRuntime: Leaving lock profiling enabled
+12-01 22:39:23.387  6851  6851 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-01 22:39:24.470  6851  6851 D AndroidRuntime: Shutting down VM
